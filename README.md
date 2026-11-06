@@ -5,5 +5,5 @@
 <p align="center">
   <a href="https://fatty.atabook.org">ata</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="starpage link">sp WIP</a>
+  <a href="https://plump.straw.page">sp</a>
 </p>
